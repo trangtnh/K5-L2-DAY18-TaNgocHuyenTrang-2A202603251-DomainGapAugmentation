@@ -1,0 +1,19 @@
+{
+  "note": "Từ thu4 (65.5), bỏ offline FDA vì gây quầng màu trên ảnh đêm/sương, tăng real=3 (90:100) và iterations=600, thêm mosaic=0.5 và mixup=0.1 để học đa tỉ lệ và giảm quá khớp.",
+  "real": 3,
+  "synth": {"count": 100},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.3,
+    "mosaic": 0.5,
+    "mixup": 0.1
+  },
+  "offline": {},
+  "iterations": 600,
+  "imgsz": 480,
+  "freeze": 10
+}

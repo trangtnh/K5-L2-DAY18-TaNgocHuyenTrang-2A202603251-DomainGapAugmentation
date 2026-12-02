@@ -1,0 +1,88 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu4 (65.5), bỏ offline FDA vì gây quầng màu trên ảnh đêm/sương, tăng real=3 (90:100) và iterations=600, thêm mosaic=0.5 và mixup=0.1 để học đa tỉ lệ và giảm quá khớp.",
+    "real": 3,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.3,
+      "mosaic": 0.5,
+      "mixup": 0.1
+    },
+    "offline": {},
+    "iterations": 600,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "mps",
+  "train_seconds": 248,
+  "labels": "55c813060859",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 32,
+        "tp": 17,
+        "fp": 4,
+        "ap50": 58.9,
+        "recall": 53.1,
+        "precision": 81.0
+      },
+      "car": {
+        "support": 109,
+        "tp": 68,
+        "fp": 13,
+        "ap50": 70.1,
+        "recall": 62.4,
+        "precision": 84.0
+      },
+      "all": {
+        "support": 141,
+        "tp": 85,
+        "fp": 17,
+        "ap50": 64.5,
+        "recall": 60.3,
+        "precision": 83.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "Giữ nguyên tham số thu4 và thêm augmentation nâng cao offline (copies=1, style=fda đổi phong cách ảnh synth theo real_train, kèm paste_car=3, paste_person=2 tăng mật độ vật nhỏ).",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.3
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 3,
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
